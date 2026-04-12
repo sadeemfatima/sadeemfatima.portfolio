@@ -78,8 +78,8 @@ layout: default
 ## 📬 Let's Connect
 
 📧 Email: [sadeemfatima2006@gmail.com](mailto:sadeemfatima2006@gmail.com)  
-💼 LinkedIn: [Sadeem Fatima](https://www.linkedin.com/in/sadeemfatima/)  
-🐙 GitHub: [sadeemfatima](https://github.com/sadeemfatima)
+💼 LinkedIn: [Linkedin](https://www.linkedin.com/in/sadeemfatima/)  
+🐙 GitHub: [GitHub](https://github.com/sadeemfatima)
 
 
 ⭐ *Thank you for visiting my portfolio!*
