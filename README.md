@@ -92,8 +92,8 @@ I enjoy building real-world projects in **web development, networking, and embed
 ## 📬 Let's Connect
 
 - 📧 Email: sadeemfatima2006@gmail.com  
-- 💼 LinkedIn: *Add your LinkedIn link here*  
-- 🐙 GitHub: *Add your GitHub profile link here*  
+- 💼 LinkedIn: *https://www.linkedin.com/in/sadeemfatima/*  
+- 🐙 GitHub: *https://github.com/sadeemfatima*  
 
 ---
 
