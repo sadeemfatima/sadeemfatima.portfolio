@@ -43,7 +43,6 @@ I enjoy building real-world projects in **web development, networking, and embed
 **Tech Stack:** Windows Server 2019, Windows 11, VirtualBox  
 - Built a virtual LAN network with server and client systems  
 - Configured Active Directory, Group Policy, DNS, and DHCP  
-🔗 Project Link: [Add link here]
 
 ---
 
@@ -51,7 +50,6 @@ I enjoy building real-world projects in **web development, networking, and embed
 **Tech Stack:** Arduino Uno, DHT11, LCD, Embedded C  
 - Developed a real-time humidity monitoring system  
 - Displayed sensor data on LCD using Arduino IDE  
-🔗 Project Link: [Add link here]
 
 ---
 
@@ -59,7 +57,6 @@ I enjoy building real-world projects in **web development, networking, and embed
 **Tech Stack:** Java, MySQL, OOP  
 - Built a console-based hotel management system  
 - Implemented OOP concepts and database (CRUD) operations  
-🔗 Project Link: [Add link here]
 
 ---
 
@@ -73,6 +70,8 @@ I enjoy building real-world projects in **web development, networking, and embed
 - [BMI Calculator](https://github.com/sadeemfatima/BMI-calculator)  
 - [Tic Tac Toe Game](https://github.com/sadeemfatima/Tic-Tac-Toe-Game)  
 - [Color Scheme Switcher](https://github.com/sadeemfatima/Color-Scheme-Switcher)
+
+  
 ## 📬 Let's Connect
 
 - 📧 Email: sadeemfatima2006@gmail.com  
