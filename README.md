@@ -71,11 +71,15 @@ I enjoy building real-world projects in **web development, networking, and embed
 - [Tic Tac Toe Game](https://github.com/sadeemfatima/Tic-Tac-Toe-Game)  
 - [Color Scheme Switcher](https://github.com/sadeemfatima/Color-Scheme-Switcher)
 
+---
+layout: default
+---
+
 ## 📬 Let's Connect
 
 📧 Email: [sadeemfatima2006@gmail.com](mailto:sadeemfatima2006@gmail.com)  
 💼 LinkedIn: [Sadeem Fatima](https://www.linkedin.com/in/sadeemfatima/)  
 🐙 GitHub: [sadeemfatima](https://github.com/sadeemfatima)
----
+
 
 ⭐ *Thank you for visiting my portfolio!*
