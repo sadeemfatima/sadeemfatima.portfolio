@@ -39,56 +39,40 @@ I enjoy building real-world projects in **web development, networking, and embed
 
 ## 📁 Projects
 
-### 🌐 Local Area Network (LAN) Setup & Server Configuration
-**Goal:** Design and implement a secure and centrally managed LAN environment using Windows Server and client systems.
-
-**Tech Stack:** Windows Server 2019, Windows 11, Oracle VirtualBox, Active Directory, Group Policy
-
-- Designed and implemented a LAN network consisting of 1 server and 2 client machines in a virtual environment  
-- Installed and configured Oracle VirtualBox for creating and managing virtual systems  
-- Deployed Windows Server 2019 with client machines running Windows 11  
-- Configured Active Directory for centralized authentication and user management  
-- Joined all client machines to a domain network for secure communication  
-- Implemented Group Policy to enforce security restrictions and control user access  
-- Configured and managed multiple network services:
-  - 🌍 DNS Server (Domain Name System)
-  - 📡 DHCP Server (Dynamic IP Assignment)
-  - 🌐 Web Server (Hosting Services)
-  - 📁 NFS Server (File Sharing)
-  - 🔄 FTP Server (File Transfer Protocol)
-- Ensured smooth communication and resource sharing between server and client systems
+### 🌐 LAN Setup & Server Configuration
+**Tech Stack:** Windows Server 2019, Windows 11, VirtualBox  
+- Built a virtual LAN network with server and client systems  
+- Configured Active Directory, Group Policy, DNS, and DHCP  
+🔗 Project Link: [Add link here]
 
 ---
 
-### 🌡️ Arduino-Based Humidity Monitoring System
-**Goal:** Design a real-time system to monitor humidity levels using embedded hardware.
-
-**Tech Stack:** Arduino Uno, DHT11 Sensor, LCD Display, Embedded C (Arduino IDE)
-
-- Developed a humidity monitoring system using Arduino Uno  
-- Integrated DHT11 sensor for real-time humidity detection  
-- Displayed live readings on LCD/LED screen  
-- Built circuit using breadboard and jumper wires  
-- Used button module for system interaction  
-- Programmed using Arduino IDE for data processing  
-- Powered and tested using USB connection  
-- Suitable for smart environment and weather monitoring applications  
+### 🌡️ Arduino Humidity Monitoring System
+**Tech Stack:** Arduino Uno, DHT11, LCD, Embedded C  
+- Developed a real-time humidity monitoring system  
+- Displayed sensor data on LCD using Arduino IDE  
+🔗 Project Link: [Add link here]
 
 ---
 
-### 💻 Front-End Web Development Projects
-**Technologies:** HTML, CSS, JavaScript
-
-- Built interactive projects including:
-  - BMI Calculator
-  - Tic Tac Toe Game
-  - Color Scheme Switcher  
-- Implemented DOM manipulation and event handling  
-- Designed responsive and user-friendly interfaces  
-- Improved logic building and problem-solving skills  
+### 🏨 Hotel Management System
+**Tech Stack:** Java, MySQL, OOP  
+- Built a console-based hotel management system  
+- Implemented OOP concepts and database (CRUD) operations  
+🔗 Project Link: [Add link here]
 
 ---
 
+### 💻 Front-End Web Projects
+**Tech Stack:** HTML, CSS, JavaScript  
+
+- Created BMI Calculator, Tic Tac Toe, and Color Switcher  
+- Used DOM manipulation and basic JavaScript logic  
+
+🔗 Project Links:  
+- [BMI Calculator](https://github.com/sadeemfatima/BMI-calculator)  
+- [Tic Tac Toe Game](https://github.com/sadeemfatima/Tic-Tac-Toe-Game)  
+- [Color Scheme Switcher](https://github.com/sadeemfatima/Color-Scheme-Switcher)
 ## 📬 Let's Connect
 
 - 📧 Email: sadeemfatima2006@gmail.com  
